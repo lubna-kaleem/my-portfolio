@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal portfolio Website - Easy Tutorials</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/d71f4aa57c.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="lklogo.jpeg" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">portfolio</a></li>
+                    <li><a href="#contact">contact</a></li>
+                    <i class="fas fa-times" onclick="closemenu()"></i>
+                </ul>
+                <i class="fas fa-bars" onclick="openmenu()"></i>
+            </nav>
+            <div class="header-text">
+                <p>Full Stack Web Developer</p>
+                <h1>Hi, I'm <span>Lubna </span><br> kaleem From India</h1>
+            </div>
+        </div>
+    </div>
+    <!------------------about------------ -->
+    <div id="About">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="women_600x800.png">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Hi, I'm Lubna Kaleem, a passionate Full Stack Web Developer. I enjoy creating
+                        responsive, user-friendly, and modern websites using HTML, CSS, JavaScript, and other web
+                        technologies.
+                        I am currently pursuing my BA while continuously improving my web development skills through
+                        practical projects and self-learning. My goal is to build professional web applications and grow
+                        as a developer in the tech industry.
+                        I am passionate about learning new technologies, solving problems, and creating clean,
+                        efficient, and visually appealing websites.</p>
+
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>web development</span><br>Create responsive and modern Website</li>
+                            <li><span>Frontend</span><br>HTML,CSS,JavaScript,React</li>
+                            <li><span>Backend</span><br>Node.js,Express.js</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>Fresher</span><br>currently building project and improving Full Stack development
+                                skills</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>present</span><br>Bachelor of Arts(In progress)</li>
+                            <li><span>2025</span><br>12th,CBSE Board</li>
+                            <li><span>2023</span><br>10th,CBSE Board</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--------------------services-----------------------  -->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Services</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Full Stack Development</h2>
+                    <p>I build complete Web application using modern frontend and backend technologies</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <h2>Frontend Development</h2>
+                    <p>I Create responsive and interactive user interfaces using HTML,CSS,JavaScript and React</p>
+                    <a href="#">Learn more</a>
+                </div>
+                <div>
+                    <i class="fa-solid fa-server"></i>
+                    <h2>Backend Development</h2>
+                    <p>I develop server-side applications.APIs and database solutions using Node.js,Expressjs and
+                        MongoDB</p>
+                    <a href="#">Learn more</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ---------------portfolio------------- --->
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub-title">My Work</h1>
+            <div class="work-list">
+                <div class="work">
+                    <img src="1000131630.png">
+                    <div class="layer">
+                        <h3>Personal portfolio Website</h3>
+                        <p>Designed and developed a responsive Personal portfolio Website to showcase my skills,
+                            project, and contact information</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="1000131629.jpg">
+                    <div class="layer">
+                        <h3>Landing page Design</h3>
+                        <p>Create a modern and responsive Landing page with clean UI. mobil-friendly layout, and smooth
+                            user experience.</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="1000131628.jpg">
+                    <div class="layer">
+                        <h3>Web Development</h3>
+                        <p>Built responsive web page using HTML,CSS,abd JavaScript to improve frontend and backend
+                            development skills and user interface Design</p>
+                        <a href="#"><i class="fa-solid fa-link"></i></a>
+                    </div>
+                </div>
+            </div>
+            <a href="#" class="btn">See more</a>
+        </div>
+    </div>
+    <!-- <-------------Contact------------->
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="coltacl">
+                    <div class="contact-left">
+                        <h1 class="sub-title">contact Me</h1>
+                        <p><i class="fa-brands fa-telegram"></i>lubnakaleem078@gmail.com</p>
+                        <p><i class="fa-solid fa-phone"></i>9815316381</p>
+                        <div class="social-icon">
+                            <a href="https://facebook.com/"><i class="fa-brands fa-square-facebook"></i></a>
+                            <a href=""><i class="fa-brands fa-square-instagram"></i></a>
+                            <a href=""><i class="fa-brands fa-twitter"></i></a>
+                            <a href=""><i class="fa-brands fa-linkedin-in"></i> </a>
+                        </div>
+                        <a href="Lubna_Kaleem_CV.pdf" download class="btn btn2">Download CV</a>
+                    </div>
+                </div>
+                <div class="contact-right">
+                    <form>
+                        <input type="text" name="Name" placeholder="Your Name" required>
+                        <input type="email" name="Email" placeholder="Your Email" required>
+                        <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="btn btn2">submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>© 2026 Lubna Kaleem | Full Stack Developer.<i class="fa-solid fa-heart"></i> All Rights Reserved</p>
+        </div>
+    </div>
+
+
+    <script>
+
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+        function opentab(tabname) {
+            for (tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+            for (tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu() {
+            sidemenu.style.right = "0";
+        }
+        function closemenu() {
+            sidemenu.style.right = "-200px";
+        }
+    </script>
+
+
+</body>
+
+</html>
